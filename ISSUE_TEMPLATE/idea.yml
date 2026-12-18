@@ -2,7 +2,8 @@ name: New Idea
 description: Suggest an idea
 title: "[IDEA] "
 labels:
-  - idea
+  - ldars
+type: Idea
 body:
   - type: textarea
     id: description
