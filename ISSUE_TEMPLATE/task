@@ -1,0 +1,56 @@
+name: Task
+description: Create a concrete piece of work for the project
+title: "[TASK] "
+labels:
+  - ldars
+type: Task
+
+body:
+  - type: textarea
+    id: goal
+    attributes:
+      label: What needs to be done?
+      description: Describe the concrete work that should be completed.
+      placeholder: Implement, create, update, fix, or document...
+    validations:
+      required: true
+
+  - type: dropdown
+    id: team
+    attributes:
+      label: Which team should handle this?
+      description: This is a suggestion. A maintainer will set the official Team field.
+      options:
+        - Development
+        - Building
+        - Gamedesign
+        - Resource Pack
+    validations:
+      required: true
+
+  - type: textarea
+    id: completion
+    attributes:
+      label: When is this task considered complete?
+      description: Describe the expected result or acceptance criteria, if known.
+      placeholder: |
+        - [ ] The feature works as expected
+        - [ ] Documentation is updated
+    validations:
+      required: false
+
+  - type: textarea
+    id: dependencies
+    attributes:
+      label: Dependencies or blockers
+      description: Does this depend on another task, decision, or team?
+    validations:
+      required: false
+
+  - type: textarea
+    id: additional
+    attributes:
+      label: Additional information
+      description: Links, references, screenshots, or other useful context.
+    validations:
+      required: false
