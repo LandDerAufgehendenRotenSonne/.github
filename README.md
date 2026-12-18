@@ -1,2 +1,1 @@
-# .github
-A annual Minecraft Event by and for our Community
+# Land der aufgehenden roten Sonne
