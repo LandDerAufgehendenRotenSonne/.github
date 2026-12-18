@@ -1,0 +1,45 @@
+name: Feature Request
+description: Propose a new feature or improvement
+title: "[FEATURE] "
+labels:
+  - ldars
+type: Feature
+
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: What would you like to add?
+      description: Describe the feature or improvement in a few sentences.
+      placeholder: I would like players to be able to...
+    validations:
+      required: true
+
+  - type: textarea
+    id: motivation
+    attributes:
+      label: Why would this be useful?
+      description: What problem does this solve, or what would it improve for the community?
+    validations:
+      required: true
+
+  - type: dropdown
+    id: team
+    attributes:
+      label: Which team would primarily work on this?
+      description: This is a suggestion. A maintainer will set the official Team field.
+      options:
+        - Development
+        - Building
+        - Gamedesign
+        - Resource Pack
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: What should the finished feature look like?
+      description: Describe the expected behavior or result. Examples and mockups are welcome.
+    validations:
+      required: false
