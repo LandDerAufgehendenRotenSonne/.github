@@ -2,7 +2,8 @@ name: Bug Report
 description: Report something that is not working correctly
 title: "[BUG] "
 labels:
-  - bug
+  - ldars
+type: Bug
 body:
   - type: textarea
     id: problem
